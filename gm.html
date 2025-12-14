@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GM Publication</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="gm-navbar">
+    <button class="gm-menu">☰ Menu</button>
+    <h2>GM Publication</h2>
+    <button id="loginBtn">Login</button>
+  </header>
+
+  <!-- Ad Slider -->
+  <section class="gm-slider">
+    <img id="sliderImg" src="images/ad1.jpg" alt="Ad">
+  </section>
+
+  <!-- Coins -->
+  <section class="gm-coins">
+    💰 Coins: <span id="coinCount">100</span>
+  </section>
+
+  <!-- Referral -->
+  <section class="gm-referral">
+    <p>Your Referral Code:</p>
+    <input type="text" id="refCode" value="GM12345" readonly>
+    <button onclick="copyCode()">Copy</button>
+  </section>
+
+  <!-- Content -->
+  <section class="gm-content">
+    <h3>Latest Content</h3>
+    <p>Here you can show articles, books, or updates.</p>
+  </section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
